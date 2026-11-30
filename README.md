@@ -26,6 +26,7 @@ npm start                              # http://localhost:4000   (admin: /admin)
 Development with hot reload: run `npm run dev` (starts server and client together), then open http://localhost:5173.
 
 After the first start you can delete `ADMIN_PASSWORD` from `.env` and change the password under **Admin → Account**.
+Never commit `server/.env`; it contains private credentials. The tracked `server/.env.example` contains placeholders only.
 
 ## Deploying to Vercel
 Import the repository into Vercel with the repository root as the project root. The included `vercel.json` builds the Vite site and routes `/api/*` through the Express serverless function. Configure these environment variables in the Vercel project settings:
